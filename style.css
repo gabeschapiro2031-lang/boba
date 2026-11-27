@@ -1,0 +1,10 @@
+body {
+	background: rgb(157, 191, 35);
+	text-align: center;	
+}
+img {
+	width:550px;
+}
+img:hover {
+transform:scale(1.1);
+}
