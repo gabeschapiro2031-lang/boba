@@ -4,6 +4,16 @@ body {
   text-align: center;
   padding: 15px;
 
+  .curtain {
+  height: 40px;
+  overflow: hidden;
+  transition: height 0.4s;
+  border: 2px solid black;
+}
+.curtain:hover {
+  height: 120px;
+}
+
   .spoiler {
   filter: blur(10px);
   transition: 2s;
@@ -11,6 +21,12 @@ body {
 
 .spoiler:hover {
   filter: blur(0.1px);
+}
+code {
+  background-color: black;
+  color: lime;
+  padding: 3px 6px;
+  border-radius: 4px;
 }
 
   h1 {
@@ -41,6 +57,7 @@ body.index-page {
 }
 body.begg-page {
   font-family: "Tangerine";
+}
 }
 body.shrine-page {
   font-family: "Butcherman";
