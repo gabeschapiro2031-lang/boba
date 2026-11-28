@@ -3,6 +3,16 @@ body {
   background: rgb(157, 191, 35);
   text-align: center;
   padding: 15px;
+
+  .spoiler {
+  filter: blur(10px);
+  transition: 2s;
+}
+
+.spoiler:hover {
+  filter: blur(0.1px);
+}
+
   h1 {
   background: linear-gradient(to right, #ff0080, #7928ca);
   -webkit-background-clip: text;
