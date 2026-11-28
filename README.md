@@ -21,4 +21,5 @@ list of all cool features with pages they appear on if applicable:
 - cool lil hype slider (beg page)
 - Secret code guesser with typewriter font and highlight using <code> (js adding random features at this point)
 - Dropdown thingy (404 page)
+
 This means i have a total of 21 additions, which is 7 extra scoops, plus the 1 scoop at the start
